@@ -1,382 +1,153 @@
+# 🚀 Student Record Management System
+
 <p align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:06b6d4&height=220&section=header&text=Student%20Management%20System&fontSize=42&fontColor=ffffff&fontAlignY=35&animation=twinkling" width="100%"/>
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:06b6d4&height=220&section=header&text=Student%20Management%20System&fontSize=42&fontColor=ffffff&fontAlignY=35&animation=twinkling" width="100%"/>
 </p>
 
 <p align="center">
-
-## 🚀 Full-Stack Student Record Management Application
-
-### ☕ Java • 🔌 JDBC • 🗄️ MySQL • 🌐 HTML • 🎨 CSS • ⚡ JavaScript
-
+  **A Full-Stack Student Record Management Application**
+  
+  Java • JDBC • MySQL • HTML5 • CSS3 • JavaScript
 </p>
 
 <p align="center">
-
-<img src="https://img.shields.io/badge/Java-Backend-orange?style=for-the-badge&logo=openjdk&logoColor=white">
-
-<img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-
-<img src="https://img.shields.io/badge/HTML5-Frontend-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-
-<img src="https://img.shields.io/badge/CSS3-Styling-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-
-<img src="https://img.shields.io/badge/JavaScript-Logic-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-
-</p>
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Project-Full--Stack-blueviolet?style=flat-square">
-
-<img src="https://img.shields.io/badge/Status-Completed-success?style=flat-square">
-
-<img src="https://img.shields.io/badge/Year-2026-blue?style=flat-square">
-
+  <img src="https://img.shields.io/badge/Java-Backend-orange?style=for-the-badge&logo=openjdk"/>
+  <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql"/>
+  <img src="https://img.shields.io/badge/HTML5-Frontend-E34F26?style=for-the-badge&logo=html5"/>
+  <img src="https://img.shields.io/badge/CSS3-Styling-1572B6?style=for-the-badge&logo=css3"/>
+  <img src="https://img.shields.io/badge/JavaScript-Logic-F7DF1E?style=for-the-badge&logo=javascript"/>
 </p>
 
 ---
 
-# 📌 About The Project
+## 📌 About The Project
 
-**Student Management System** is a full-stack web application created to manage student records through a simple and interactive dashboard.
+Student Record Management System is a full-stack web application designed to manage student information through an interactive dashboard.
 
-The application connects a **Java backend** with a **MySQL database** and provides a web-based frontend for performing student management operations.
+The application uses Java for backend development, JDBC for database connectivity, and MySQL for storing student records. The frontend is developed using HTML, CSS, and JavaScript.
 
-The system allows users to:
+The main objective of this project is to make student record management easier, faster, and more organized.
 
-* 👨‍🎓 Add student records
-* 📋 View all students
-* 🔍 Search students by ID
-* ✏️ Update student information
-* 🗑️ Delete student records
-* 📊 View student statistics
+### 🎯 Project Objectives
 
-### 💡 Main Goal
-
-> Make student record management simple, organized, and easy to use.
+- Manage student information efficiently.
+- Perform CRUD operations.
+- Connect Java applications with MySQL.
+- Understand frontend and backend integration.
+- Practice Object-Oriented Programming concepts.
+- Work with SQL queries and database management.
 
 ---
 
-# ✨ Features
+## ✨ Key Features
 
-<table align="center">
+| Feature | Description |
+|---|---|
+| ➕ Add Student | Add new student records |
+| 📋 View Students | Display student information |
+| 🔍 Search Student | Search records using student ID |
+| ✏️ Update Student | Modify existing information |
+| 🗑️ Delete Student | Remove student records |
+| 📊 Dashboard | Display student statistics |
 
-<tr>
+### 📊 Dashboard Highlights
 
-<td align="center" width="180">
-
-### 👨‍🎓
-
-<b>Add Student</b>
-
-<br>
-
-Create new student records
-
-</td>
-
-<td align="center" width="180">
-
-### 📋
-
-<b>View Students</b>
-
-<br>
-
-Display all records
-
-</td>
-
-<td align="center" width="180">
-
-### 🔍
-
-<b>Search</b>
-
-<br>
-
-Find students by ID
-
-</td>
-
-<td align="center" width="180">
-
-### ✏️
-
-<b>Update</b>
-
-<br>
-
-Modify student details
-
-</td>
-
-<td align="center" width="180">
-
-### 🗑️
-
-<b>Delete</b>
-
-<br>
-
-Remove records
-
-</td>
-
-</tr>
-
-</table>
-
-### 📊 Dashboard Features
-
-* 👥 Total Students
-* 📈 Average Marks
-* 🏫 Total Classes
-* 📋 Student Records
-* 🔍 Student Search
-* ✏️ Edit Student
-* 🗑️ Delete Student
+- Total Students
+- Average Marks
+- Total Classes
+- Student Records
+- Search and Edit Options
 
 ---
 
-# 🧠 How It Works
+## 🛠️ Technologies Used
+
+### Backend
+- Java
+- JDBC
+- Java HTTP Server
+- JSON
+- Object-Oriented Programming
+
+### Frontend
+- HTML5
+- CSS3
+- JavaScript
+- Fetch API
+
+### Database
+- MySQL
+- SQL
+- Prepared Statements
+- CRUD Operations
+
+### Development Tools
+- Visual Studio Code / IntelliJ IDEA
+- MySQL Workbench
+- Git
+- GitHub
+
+---
+
+## 🧠 System Architecture
 
 ```text
-                         👤 USER
-                           │
-                           ▼
-              ┌─────────────────────────┐
-              │       🎨 FRONTEND       │
-              │                         │
-              │      HTML / CSS / JS    │
-              │                         │
-              │       Dashboard         │
-              │       Student List      │
-              │       Add Student       │
-              │       Search Student    │
-              └────────────┬────────────┘
-                           │
-                           │ HTTP Requests
-                           │ Fetch API
-                           ▼
-              ┌─────────────────────────┐
-              │       ☕ BACKEND        │
-              │                         │
-              │          Java           │
-              │       HTTP Server       │
-              │        API Layer        │
-              └────────────┬────────────┘
-                           │
-                           │ JDBC
-                           ▼
-              ┌─────────────────────────┐
-              │       🗄️ DATABASE       │
-              │                         │
-              │          MySQL          │
-              │                         │
-              │        students         │
-              └─────────────────────────┘
+                   USER
+                     |
+                     ▼
+          ┌─────────────────────┐
+          │      FRONTEND       │
+          │                     │
+          │   HTML / CSS / JS   │
+          │                     │
+          │     Dashboard       │
+          │   Student Records   │
+          └──────────┬──────────┘
+                     |
+                 Fetch API
+                     |
+                     ▼
+          ┌─────────────────────┐
+          │      BACKEND        │
+          │                     │
+          │        Java         │
+          │     HTTP Server     │
+          │      API Layer      │
+          └──────────┬──────────┘
+                     |
+                    JDBC
+                     |
+                     ▼
+          ┌─────────────────────┐
+          │      DATABASE       │
+          │                     │
+          │       MySQL         │
+          │                     │
+          │      Students       │
+          └─────────────────────┘
 ```
 
 ---
 
-# 🛠️ Tech Stack
+## 🔗 API Endpoints
 
-<p align="center">
+The application provides REST-style endpoints for student record management.
 
-<img src="https://skillicons.dev/icons?i=java,mysql,html,css,js,git,github" />
+| HTTP Method | Endpoint | Purpose |
+|---|---|---|
+| GET | `/api/students` | Get all students |
+| POST | `/api/students` | Add a student |
+| GET | `/api/students/{id}` | Search student |
+| PUT | `/api/students/{id}` | Update student |
+| DELETE | `/api/students/{id}` | Delete student |
 
-</p>
-
-## ☕ Backend
-
-* ☕ Java
-* 🔌 JDBC
-* 🌐 Java HTTP Server
-* 🔗 REST-style API
-* 📦 JSON responses
-
-## 🗄️ Database
-
-* 🐬 MySQL
-* 📊 SQL
-* 🔐 Prepared Statements
-* 🔄 CRUD Operations
-
-## 🎨 Frontend
-
-* 🌐 HTML5
-* 🎨 CSS3
-* ⚡ JavaScript
-* 🔄 Fetch API
-* 🖥️ Interactive Dashboard
-
----
-
-# 🔗 API Endpoints
-
-```text
-┌──────────┬───────────────────────┬────────────────────┐
-│ Method   │ Endpoint              │ Purpose            │
-├──────────┼───────────────────────┼────────────────────┤
-│ GET      │ /api/students         │ Get all students   │
-│ POST     │ /api/students         │ Add student        │
-│ GET      │ /api/students/{id}    │ Search student     │
-│ PUT      │ /api/students/{id}    │ Update student     │
-│ DELETE   │ /api/students/{id}    │ Delete student     │
-└──────────┴───────────────────────┴────────────────────┘
-```
-
-## 📋 Get All Students
-
-```http
-GET /api/students
-```
-
-Example:
-
-```text
-http://localhost:8080/api/students
-```
-
----
-
-## ➕ Add Student
-
-```http
-POST /api/students
-```
-
-Example data:
-
-```text
-studentId=101
-name=Rahul Sharma
-age=18
-classNo=12
-marks=85.5
-```
-
----
-
-## 🔍 Search Student
-
-```http
-GET /api/students/101
-```
-
----
-
-## ✏️ Update Student
-
-```http
-PUT /api/students/101
-```
-
-Example data:
-
-```text
-name=Rahul Singh
-age=19
-classNo=12
-marks=91
-```
-
----
-
-## 🗑️ Delete Student
-
-```http
-DELETE /api/students/101
-```
-
----
-
-# 🗄️ Database
-
-## Database Name
-
-```text
-SMS
-```
-
-## Main Table
-
-```text
-students
-```
-
-### 📊 Table Structure
-
-| Column      | Type    | Description       |
-| ----------- | ------- | ----------------- |
-| `studentId` | INT     | Unique student ID |
-| `name`      | VARCHAR | Student name      |
-| `age`       | INT     | Student age       |
-| `classNo`   | INT     | Student class     |
-| `marks`     | DOUBLE  | Student marks     |
-
----
-
-# 🧾 SQL Setup
-
-```sql
-CREATE DATABASE SMS;
-
-USE SMS;
-
-CREATE TABLE students (
-    studentId INT PRIMARY KEY,
-    name VARCHAR(100) NOT NULL,
-    age INT NOT NULL,
-    classNo INT NOT NULL,
-    marks DOUBLE NOT NULL
-);
-```
-
----
-
-# 📂 Project Structure
-
-```text
-Student-Management-System/
-│
-├── 📖 README.md
-│
-├── 🖼️ Student Management Dashboard.png
-├── 🖼️ Student Records.png
-│
-├── ☕ Main.java
-├── ☕ Student.java
-├── ☕ StudentManager.java
-├── 🗄️ DBconnection.java
-│
-└── ⚙️ new_sms.iml
-```
-
----
-
-# ☕ Backend Architecture
-
-## `Main.java`
-
-The main backend file is responsible for:
-
-* 🚀 Starting the Java HTTP server
-* 🌐 Serving the frontend
-* 🔗 Handling API requests
-* 📦 Returning JSON responses
-* 🔄 Connecting API routes with `StudentManager`
-
-The backend runs on:
+**Base URL:**
 
 ```text
 http://localhost:8080/
 ```
 
-API:
+**Example API:**
 
 ```text
 http://localhost:8080/api/students
@@ -384,369 +155,25 @@ http://localhost:8080/api/students
 
 ---
 
-## 👨‍🎓 `Student.java`
+## 🗄️ Database Configuration
 
-`Student.java` represents the student model.
+**Database Name:** `SMS`
 
-```text
-Student
-│
-├── studentId
-├── name
-├── age
-├── classNo
-└── marks
-```
+**Table Name:** `students`
 
-The class contains:
+### Table Structure
 
-* Constructor
-* Getters
-* Setters
-* `toString()`
+| Column | Data Type | Description |
+|---|---|---|
+| studentId | INT | Unique student ID |
+| name | VARCHAR(100) | Student name |
+| age | INT | Student age |
+| classNo | INT | Student class |
+| marks | DOUBLE | Student marks |
 
----
+### SQL Setup
 
-## 🧠 `StudentManager.java`
-
-`StudentManager.java` handles the database operations.
-
-```text
-StudentManager
-│
-├── ➕ addStudent()
-│
-├── 📋 getAllStudents()
-│
-├── 🔍 searchStudent()
-│
-├── ✏️ updateStudent()
-│
-└── 🗑️ deleteStudent()
-```
-
----
-
-## 🗄️ `DBconnection.java`
-
-`DBconnection.java` manages the connection between Java and MySQL using JDBC.
-
-```text
-Java
- │
- │ JDBC
- ▼
-MySQL
- │
- ▼
-SMS Database
- │
- ▼
-students Table
-```
-
----
-
-# 🎨 Frontend
-
-The frontend provides an interactive dashboard.
-
-```text
-🏠 Dashboard
-      │
-      ├── 👥 Total Students
-      ├── 📈 Average Marks
-      └── 🏫 Total Classes
-
-📋 Student List
-      │
-      ├── ✏️ Edit
-      └── 🗑️ Delete
-
-➕ Add Student
-
-🔍 Search Student
-```
-
-The frontend communicates with the Java backend using JavaScript `fetch()` requests.
-
----
-
-# 🖼️ Project Screenshots
-
-## 🏠 Student Management Dashboard
-
-<p align="center">
-
-<img src="./Student Management Dashboard.png" width="95%" alt="Student Management Dashboard">
-
-</p>
-
-<p align="center">
-
-<b>Interactive Student Management Dashboard</b>
-
-</p>
-
----
-
-## 📋 Student Records
-
-<p align="center">
-
-<img src="./Student Records.png" width="95%" alt="Student Records">
-
-</p>
-
-<p align="center">
-
-<b>Student Records Management Interface</b>
-
-</p>
-
----
-
-# 🖥️ Application Preview
-
-<table align="center">
-
-<tr>
-
-<td align="center" width="50%">
-
-<img src="./Student Management Dashboard.png" width="100%" alt="Dashboard">
-
-<br><br>
-
-### 🏠 Dashboard
-
-</td>
-
-<td align="center" width="50%">
-
-<img src="./Student Records.png" width="100%" alt="Student Records">
-
-<br><br>
-
-### 📋 Student Records
-
-</td>
-
-</tr>
-
-</table>
-
----
-
-# 🔄 CRUD Flow
-
-```text
-                     👨‍🎓 STUDENT
-                          │
-                          ▼
-                 ┌────────────────┐
-                 │    CREATE      │
-                 │   ➕ Add       │
-                 └───────┬────────┘
-                         │
-                         ▼
-                 ┌────────────────┐
-                 │     READ       │
-                 │ 📋 View/Search │
-                 └───────┬────────┘
-                         │
-               ┌─────────┴─────────┐
-               │                   │
-               ▼                   ▼
-        ┌──────────────┐    ┌──────────────┐
-        │   UPDATE     │    │    DELETE    │
-        │   ✏️ Edit    │    │   🗑️ Remove  │
-        └──────────────┘    └──────────────┘
-```
-
----
-
-# 👥 Our Team
-
-<p align="center">
-
-## 🚀 Two Developers • One Project • One Goal
-
-</p>
-
-<br>
-
-<table align="center">
-
-<tr>
-
-<td align="center" width="350">
-
-<img src="https://github.com/Iamrudrx.png?size=300" width="160" height="160" alt="Rudrapratap Singh Rajpoot">
-
-<br><br>
-
-<h2>👨‍💻 Rudrapratap Singh Rajpoot</h2>
-
-<p>
-
-<b>Backend & Database Developer</b>
-
-</p>
-
-<p>
-
-<img src="https://img.shields.io/badge/Backend-Java-orange?style=flat-square">
-
-<img src="https://img.shields.io/badge/Database-MySQL-blue?style=flat-square">
-
-</p>
-
-<p>
-
-☕ Java Backend<br>
-🗄️ MySQL Database<br>
-🔌 JDBC<br>
-🔗 API Development<br>
-🔄 CRUD Operations<br>
-🧪 Backend Testing
-
-</p>
-
-<a href="https://github.com/Iamrudrx">
-
-<img src="https://img.shields.io/badge/GitHub-Iamrudrx-181717?style=for-the-badge&logo=github&logoColor=white">
-
-</a>
-
-</td>
-
-<td width="60"></td>
-
-<td align="center" width="350">
-
-<img src="https://github.com/sahna4352.png?size=300" width="160" height="160" alt="sahna4352">
-
-<br><br>
-
-<h2>🎨 sahna4352</h2>
-
-<p>
-
-<b>Frontend Developer</b>
-
-</p>
-
-<p>
-
-<img src="https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS-E34F26?style=flat-square">
-
-<img src="https://img.shields.io/badge/JavaScript-UI-F7DF1E?style=flat-square">
-
-</p>
-
-<p>
-
-🌐 HTML<br>
-🎨 CSS<br>
-⚡ JavaScript<br>
-🖥️ UI Design<br>
-📊 Dashboard<br>
-🔗 Frontend Integration
-
-</p>
-
-<a href="https://github.com/sahna4352">
-
-<img src="https://img.shields.io/badge/GitHub-sahna4352-181717?style=for-the-badge&logo=github&logoColor=white">
-
-</a>
-
-</td>
-
-</tr>
-
-</table>
-
----
-
-# 🏆 Team Contributions
-
-<table align="center">
-
-<tr>
-
-<th>👤 Member</th>
-<th>💼 Role</th>
-<th>🛠️ Main Responsibilities</th>
-
-</tr>
-
-<tr>
-
-<td align="center">
-
-👨‍💻 <b>Rudrapratap Singh Rajpoot</b>
-
-</td>
-
-<td align="center">
-
-Backend + Database
-
-</td>
-
-<td>
-
-☕ Java • JDBC • MySQL • API • CRUD
-
-</td>
-
-</tr>
-
-<tr>
-
-<td align="center">
-
-🎨 <b>sahna4352</b>
-
-</td>
-
-<td align="center">
-
-Frontend
-
-</td>
-
-<td>
-
-HTML • CSS • JavaScript • UI • Dashboard
-
-</td>
-
-</tr>
-
-</table>
-
----
-
-# 🚀 Installation
-
-## 1️⃣ Clone Repository
-
-```bash
-git clone https://github.com/YOUR-USERNAME/Student-Management-System.git
-```
-
-```bash
-cd Student-Management-System
-```
-
----
-
-## 2️⃣ Create Database
-
-Open MySQL and execute:
+Execute the following queries in MySQL Workbench:
 
 ```sql
 CREATE DATABASE SMS;
@@ -764,38 +191,70 @@ CREATE TABLE students (
 
 ---
 
-## 3️⃣ Configure MySQL
-
-Open:
+## 📂 Project Structure
 
 ```text
-DBconnection.java
+Student-Record-Management-System/
+│
+├── Main.java
+├── Student.java
+├── StudentManager.java
+├── DBconnection.java
+│
+├── html (1).html
+│
+├── Student Management Dashboard.png
+├── Student Records.png
+│
+├── README.md
+└── .gitignore
 ```
 
-Change:
+---
+
+## ⚙️ Installation & Setup
+
+Follow these steps to run the project locally.
+
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/himanshu-122/Student_Record_Management.git
+```
+
+```bash
+cd Student_Record_Management
+```
+
+### 2. Create MySQL Database
+
+Open MySQL Workbench and execute the SQL queries provided in the Database Configuration section.
+
+### 3. Configure Database Connection
+
+Open `DBconnection.java`.
+
+Configure your local MySQL connection:
 
 ```java
 private static final String URL =
         "jdbc:mysql://localhost:3306/SMS";
 
-private static final String USER =
-        "root";
+private static final String USER = "root";
 
 private static final String PASSWORD =
         "YOUR_MYSQL_PASSWORD";
 ```
 
-⚠️ **Never upload your real MySQL password to GitHub.**
+Use your own local MySQL credentials.
 
----
+**Important:** Never upload your actual database password to GitHub.
 
-## 4️⃣ Add MySQL Connector
+### 4. Add MySQL Connector
 
-Make sure **MySQL Connector/J** is added to your Java project.
+Add MySQL Connector/J to the Java project classpath.
 
----
-
-## 5️⃣ Run Backend
+### 5. Run Application
 
 Run:
 
@@ -803,21 +262,15 @@ Run:
 Main.java
 ```
 
-You should see:
+The backend should start at:
 
 ```text
-Backend Server running at:
 http://localhost:8080/
-
-API Endpoint available at:
-http://localhost:8080/api/students
 ```
 
----
+### 6. Open Application
 
-## 6️⃣ Open Application
-
-Open your browser:
+Open your browser and visit:
 
 ```text
 http://localhost:8080/
@@ -825,204 +278,107 @@ http://localhost:8080/
 
 ---
 
-# 🔐 Security
+## 📸 Project Screenshots
 
-Before uploading the project to GitHub:
+### 🏠 Student Management Dashboard
 
-### ❌ Never Upload
+![Student Management Dashboard](./Student%20Management%20Dashboard.png)
 
-```text
-Passwords
-API Keys
-.env files
-Private Credentials
-Database Secrets
-```
+### 📋 Student Records
 
-### ✅ Use
-
-```text
-.gitignore
-Environment Variables
-Configuration Files
-```
+![Student Records](./Student%20Records.png)
 
 ---
 
-# 📝 Recommended `.gitignore`
+## 🔄 CRUD Operations
 
-```gitignore
-# IntelliJ IDEA
-.idea/
-*.iml
+CRUD stands for:
 
-# Java
-*.class
-out/
+| Operation | Meaning |
+|---|---|
+| Create | Add new student records |
+| Read | View student records |
+| Update | Modify student information |
+| Delete | Remove student records |
 
-# Environment
-.env
-
-# Configuration
-config.properties
-
-# Database credentials
-database.properties
-
-# Logs
-*.log
-
-# Operating System
-.DS_Store
-Thumbs.db
-```
+These operations help manage student information efficiently.
 
 ---
 
-# 📈 Future Improvements
+## 🎓 Skills Demonstrated
 
-```text
-🔐 User Authentication
-👨‍🏫 Teacher Login
-📊 Advanced Analytics
-📈 Performance Charts
-📱 Better Mobile UI
-🔎 Advanced Filtering
-📄 Export to PDF
-📊 Export to Excel
-☁️ Cloud Deployment
-🔒 Environment Variables
-📚 Swagger/OpenAPI Documentation
-```
+Through this project, I am practising and improving my knowledge of:
 
----
-
-# 🎯 Learning Outcomes
-
-This project helped us practice:
-
-```text
-☕ Java OOP
-🔌 JDBC
-🗄️ MySQL
-📝 SQL
-🌐 HTTP APIs
-🔗 Frontend ↔ Backend Communication
-⚡ JavaScript Fetch API
-🎨 UI Development
-🔄 CRUD Operations
-🐙 Git & GitHub
-🤝 Team Collaboration
-```
+- Java Programming
+- Object-Oriented Programming (OOP)
+- JDBC Connectivity
+- MySQL Database Management
+- SQL Queries
+- HTML5 and CSS3
+- JavaScript
+- API Integration
+- Git and GitHub
+- Full-Stack Application Development
 
 ---
 
-# 🌟 Why This Project?
+## 🚀 Future Improvements
 
-This project demonstrates how different technologies work together:
+Some features that can be added in future versions:
 
-```text
-        ☕ JAVA
-           │
-           ▼
-        🔗 API
-           │
-           ▼
-     ⚡ JAVASCRIPT
-           │
-           ▼
-        🎨 UI
-           │
-           ▼
-       👤 USER
-           │
-           │
-           ▼
-       🗄️ MYSQL
-```
-
-It combines **backend development, database management, API development, frontend development, and teamwork** into one practical project.
+- User Authentication
+- Admin Login
+- Advanced Search and Filtering
+- Export Student Records to PDF
+- Export Data to Excel
+- Improved Responsive Design
+- Advanced Dashboard Analytics
+- Better Error Handling
 
 ---
 
-# ⭐ Support
+## 👨‍💻 Developer
 
 <p align="center">
+  <img src="https://github.com/himanshu-122.png?size=180" width="150" alt="Himanshu Kumar"/>
+</p>
 
-### ⭐ If you like this project, give it a Star!
+<h3 align="center">Himanshu Kumar</h3>
 
+<p align="center">
+  B.Tech Computer Science & Engineering
 </p>
 
 <p align="center">
+  **Aspiring Software Developer | Java | Web Development**
+</p>
 
-<img src="https://img.shields.io/badge/⭐-Star%20This%20Repository-yellow?style=for-the-badge">
-
-<img src="https://img.shields.io/badge/🍴-Fork%20This%20Repository-blue?style=for-the-badge">
-
+<p align="center">
+  <a href="https://github.com/himanshu-122">
+    <img src="https://img.shields.io/badge/GitHub-himanshu--122-181717?style=for-the-badge&logo=github"/>
+  </a>
 </p>
 
 ---
 
-# 🤝 Contributions
+## 📚 Project Acknowledgement
 
-Contributions and suggestions are welcome.
+This project is based on an existing open-source Student Management System.
 
-```text
-🍴 Fork Repository
-       ↓
-🌿 Create Branch
-       ↓
-💻 Make Changes
-       ↓
-📝 Commit Changes
-       ↓
-🚀 Push Changes
-       ↓
-🔀 Create Pull Request
-```
+Original source repository:
 
----
+[Student Record Management – Original GitHub Repository](https://github.com/Iamrudrx/Student_Record_Management-System)
 
-
-
-```text
-☕ Java
-🔌 JDBC
-🗄️ MySQL
-🔗 Backend API
-🔄 CRUD
-```
-
----
-
-## 🎨 sahna4352
-
-**Frontend Developer**
-
-GitHub: **@sahna4352**
-
-```text
-🌐 HTML
-🎨 CSS
-⚡ JavaScript
-🖥️ Frontend
-📊 Dashboard
-```
+I am using this project as a learning reference and will maintain attribution while working on my own improvements and modifications.
 
 ---
 
 <p align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:7c3aed&height=150&section=footer&animation=twinkling" width="100%"/>
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:7c3aed&height=130&section=footer"/>
 </p>
 
 <p align="center">
-
-## 💜 Built With Teamwork & Code
-
-### ☕ Java • 🗄️ MySQL • 🌐 HTML • 🎨 CSS • ⚡ JavaScript
-
-### 🚀 Student Management System • 2026
-
+  **Built with Java, MySQL and Web Technologies**
+  
+  ⭐ Thanks for visiting this repository!
 </p>
