@@ -983,13 +983,7 @@ Contributions and suggestions are welcome.
 
 ---
 
-# 📬 Developer Profiles
 
-## 👨‍💻 Rudrapratap Singh Rajpoot
-
-**Backend & Database Developer**
-
-GitHub: **@Iamrudrx**
 
 ```text
 ☕ Java
